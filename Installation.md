@@ -1,6 +1,7 @@
 ## Requirements
 
 Currently we support deploying tango services using following version of:
+* Unix based OS
 * Go 1.13
 * **Database** using PostgreSQL
 * **In Memory Cache** using Redis
